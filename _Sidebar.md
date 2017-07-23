@@ -1,4 +1,4 @@
-#Featured Samples
+### Featured Samples
 
 - [Bing Map with Canvas Marker.](https://plnkr.co/l8I40t)
 - [Layered Bing map with multiple databound markers.](https://plnkr.co/XAokXU)
