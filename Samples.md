@@ -9,6 +9,7 @@ On this page, you will find various plunker samples illustrating the use of Angu
 # Custom Marker Samples
 
 - [Bing Map with Canvas Marker (easily create any custom marker shapes)](https://plnkr.co/l8I40t)
+- [Bing Map with Rotated Image Marker](http://plnkr.co/2fPZld)
 
 # Advanced Samples
 
