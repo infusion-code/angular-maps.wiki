@@ -12,6 +12,7 @@ On this page, you will find various plunker samples illustrating the use of Angu
 - [Bing Map with Rotated Image Marker](http://plnkr.co/2fPZld)
 - [Bing Map with Scaled Image Marker](https://plnkr.co/5aMrpF)
 - [Bing Map with Rounded Image Marker](https://plnkr.co/kLjeK2)
+- [Bing Map with Font Based Marker (use any icon font)](https://plnkr.co/hyaCYj)
 
 # Advanced Samples
 
