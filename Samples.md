@@ -11,6 +11,7 @@ On this page, you will find various plunker samples illustrating the use of Angu
 - [Bing Map with Canvas Marker (easily create any custom marker shapes)](https://plnkr.co/l8I40t)
 - [Bing Map with Rotated Image Marker](http://plnkr.co/2fPZld)
 - [Bing Map with Scaled Image Marker](https://plnkr.co/5aMrpF)
+- [Bing Map with Rounded Image Marker](https://plnkr.co/kLjeK2)
 
 # Advanced Samples
 
