@@ -1,5 +1,9 @@
 # Release Change Log
 
+### 0.5.5
+- dynamic size cluster marker support for Google.
+- fix issue with Box attribute on x-map component for Google.
+
 ### 0.5.3
 - clustering support for Google.
 
