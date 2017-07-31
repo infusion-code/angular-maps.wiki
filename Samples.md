@@ -1,9 +1,9 @@
 # Overview
-On this page, you will find various plunker samples illustrating the use of Angular Maps. 
+On this page, you will find various plunker samples illustrating the use of Angular Maps. Some samples contain both a Google and Bing implementation. Compare the code to see that the implementations are the same, the only difference being the injected map loader, which is exactly the objective of x-maps. 
 
 # Basic Map Samples
 
-- [Simple Bing map with marker](https://plnkr.co/1LdCQx)
+- Simple map with marker - [Bing](https://plnkr.co/1LdCQx) | [Google](https://plnkr.co/RdzF4P)
 - [Basic Bing map with multiple databound markers.](https://plnkr.co/T76hHj)
 
 # Custom Marker Samples
@@ -17,5 +17,5 @@ On this page, you will find various plunker samples illustrating the use of Angu
 # Advanced Samples
 
 - [Layered Bing map with multiple databound markers.](https://plnkr.co/XAokXU)
-- [Bing Map with multiple databound markers in a cluster layer.](https://plnkr.co/o4r20z)
+- Map with multiple data-bound markers in a cluster layer with dynamic size markers - [Bing](https://plnkr.co/o4r20z) | [Google](https://plnkr.co/DBHpzO)
 - [Bing Map with spider cluster. Wicked. Special shoutout to @rbrundritt.](https://plnkr.co/GnHk3B)
