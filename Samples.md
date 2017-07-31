@@ -4,7 +4,7 @@ On this page, you will find various plunker samples illustrating the use of Angu
 # Basic Map Samples
 
 - Simple map with marker - [Bing](https://plnkr.co/1LdCQx) | [Google](https://plnkr.co/RdzF4P)
-- [Basic Bing map with multiple databound markers.](https://plnkr.co/T76hHj)
+- Basic map with multiple data-bound markers - [Bing](https://plnkr.co/T76hHj) | [Google](https://plnkr.co/1bDGYI)
 
 # Custom Marker Samples
 
