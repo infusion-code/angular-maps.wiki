@@ -2,5 +2,6 @@
 
 - [Bing Map with Canvas Marker.](https://plnkr.co/l8I40t)
 - [Layered Bing map with multiple databound markers.](https://plnkr.co/XAokXU)
-- [Bing Map with multiple databound markers in a cluster layer.](https://plnkr.co/o4r20z)
+- [Bing Map with multiple data-bound markers in a cluster layer with dynamic markers.](https://plnkr.co/o4r20z)
+- [Google Map with multiple data-bound markers in a cluster with dynamic size markers](https://plnkr.co/DBHpzO)
 - [Bing Map with spider cluster.](https://plnkr.co/GnHk3B)
