@@ -6,6 +6,9 @@ On this page, you will find various plunker samples illustrating the use of Angu
 - Simple map with marker - [Bing](https://plnkr.co/1LdCQx) | [Google](https://plnkr.co/RdzF4P)
 - Basic map with multiple data-bound markers - [Bing](https://plnkr.co/T76hHj) | [Google](https://plnkr.co/1bDGYI)
 
+# Polygons and Polylines
+- Map with complex polygon shape - [Bing](https://plnkr.co/XWUvn8) | [Google](https://plnkr.co/eULSTs)
+
 # Custom Marker Samples
 
 - [Bing Map with Canvas Marker (easily create any custom marker shapes)](https://plnkr.co/l8I40t)
