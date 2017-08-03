@@ -1,5 +1,8 @@
 # Release Change Log
 
+### 0.5.6
+ - zoom aware labeling and tool tip capabilities for polygons.
+
 ### 0.5.5
 - dynamic size cluster marker support for Google.
 - fix issue with Box attribute on x-map component for Google.
