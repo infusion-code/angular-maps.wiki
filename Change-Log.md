@@ -1,5 +1,12 @@
 # Release Change Log
 
+### 0.5.10
+ - support for labeling on GoogleMaps and supressing labels in bing maps. Use of MapTypeId.aerial will now show satellite maps without labels and MapTypeId.hybrid will show satellite with labels in booth google and bing. Default now is MapTypeId.hybrid. 
+
+### 0.5.9
+ - ability to use complex multi-line paths on polyline via support for array of array. This is mostly for large scale polyline use with 1000s of lines. 
+ - tool tip capabilities for polylines
+
 ### 0.5.6
  - zoom aware labeling and tool tip capabilities for polygons.
 
