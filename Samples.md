@@ -19,7 +19,7 @@ On this page, you will find various plunker samples illustrating the use of Angu
 
 # Large Data
 - Map using MarkerLayer for large amounts of markers, 20,000 unclustered - [Bing](http://plnkr.co/bb8wu5) | [Google](http://plnkr.co/nL0DRx)
-- Map using MarkerLayer for large amounts of markers, 50,000 clustered with actions to dynamically un-cluster, show/hide and reduce grid size - [Bing])(http://plnkr.co/anhrCF) | [Google](http://plnkr.co/2Lxrw9)
+- Map using MarkerLayer for large amounts of markers, 50,000 clustered with actions to dynamically un-cluster, show/hide and reduce grid size - [Bing](http://plnkr.co/anhrCF) | [Google](http://plnkr.co/2Lxrw9)
 
 # Advanced Samples
 
