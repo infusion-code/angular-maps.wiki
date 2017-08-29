@@ -1,5 +1,14 @@
 # Release Change Log
 
+### 0.6.4
+ - introduced polygon layer component for the performant rendering of large number of complex polygons (<5,000 with 3,000 points each, inner and outer rings). Sample coming soon. 
+
+### 0.6.3
+ - introduced streaming for marker layer to stream marker locations into the map for a 'display as it loads' experience. 
+
+### 0.6.0
+ - introduced marker layer component for the performant rendering of large number of markers (> 10,000). See Sample Wiki for an demonstration.
+
 ### 0.5.10
  - support for labeling on GoogleMaps and supressing labels in bing maps. Use of MapTypeId.aerial will now show satellite maps without labels and MapTypeId.hybrid will show satellite with labels in booth google and bing. Default now is MapTypeId.hybrid. 
 
