@@ -1,5 +1,8 @@
 # Release Change Log
 
+### 0.6.5
+ - added streaming capability for polygon layer to stream polygons into map for a 'display as it loads' experience.
+
 ### 0.6.4
  - introduced polygon layer component for the performant rendering of large number of complex polygons (<5,000 with 3,000 points each, inner and outer rings). Sample coming soon. 
 
