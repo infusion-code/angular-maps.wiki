@@ -1,5 +1,9 @@
 # Release Change Log
 
+### 0.6.13
+ - added additional events to markers.
+ - minor bug fixes.
+
 ### 0.6.5
  - added streaming capability for polygon layer to stream polygons into map for a 'display as it loads' experience.
 
