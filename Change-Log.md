@@ -1,5 +1,9 @@
 # Release Change Log
 
+### 0.7.0
+ - added editable polygon capability for google and bing. 
+ - changed type of polygon emitters to IPolygonEvent.
+
 ### 0.6.13
  - added additional events to markers.
  - minor bug fixes.
