@@ -8,6 +8,7 @@ On this page, you will find various plunker samples illustrating the use of Angu
 
 ### Polygons and Polylines
 - Map with complex polygon shape - [Bing](https://plnkr.co/XWUvn8) | [Google](https://plnkr.co/eULSTs)
+- Editable polygons - [Bing]() | [Google](https://plnkr.co/9EpFlp)
 
 ### Custom Marker Samples
 
