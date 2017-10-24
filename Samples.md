@@ -23,7 +23,7 @@ On this page, you will find various plunker samples illustrating the use of Angu
 
 ### Advanced Samples
 
-- [Layered Bing map with multiple databound markers.](https://plnkr.co/XAokXU)
+- Layered map with multiple databound markers - [Bing](https://plnkr.co/XAokXU) | [Google](https://plnkr.co/mC8GRL)
 - Map with multiple data-bound markers in a cluster layer with dynamic size markers - [Bing](https://plnkr.co/o4r20z) | [Google](https://plnkr.co/DBHpzO)
 - [Bing Map with spider cluster. Wicked. Special shoutout to @rbrundritt.](https://plnkr.co/GnHk3B)
 
