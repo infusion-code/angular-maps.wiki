@@ -8,7 +8,7 @@ https://stackblitz.com/edit/angular4-nha6fc - We'll be looking to move all the s
 ### Basic Map Samples
 
 - Simple map with marker - [Bing](https://stackblitz.com/edit/bing-basic-map-with-single-marker) | [Google](https://stackblitz.com/edit/google-basic-map-with-single-marker)
-- Basic map with multiple data-bound markers - [Bing](https://next.plnkr.co/plunk/T76hHj) | [Google](https://next.plnkr.co/plunk/1bDGYI)
+- Basic map with multiple data-bound markers - [Bing](https://stackblitz.com/edit/bing-basic-map-with-data-bound-markers) | [Google](https://stackblitz.com/edit/google-basic-map-with-data-bound-markers)
 
 ### Polygons and Polylines
 - Map with complex polygon shape - [Bing](https://next.plnkr.co/plunk/XWUvn8) | [Google](https://next.plnkr.co/plunk/eULSTs)
