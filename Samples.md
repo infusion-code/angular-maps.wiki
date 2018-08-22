@@ -1,7 +1,13 @@
 # Overview
 On this page, you will find various plunker samples illustrating the use of Angular Maps. Some samples contain both a Google and Bing implementation. Compare the code to see that the implementations are the same, the only difference being the injected map loader, which is exactly the objective of x-maps. 
 
-**Note**: All samples have been moved from Plunker to Stackblitz as we had a lot of stability issues with Plunker. Try Stackblitz, it's a great platform for experimentation... The Plunker samples are still there, but are no longer maintained...
+<span style="color:red"></span>
+
+```diff
+--Note--: All samples have been moved from Plunker to Stackblitz as we had a lot of stability issues 
+--with Plunker. Try Stackblitz, it's a great platform for experimentation... The Plunker samples are still 
+--there, but are no longer maintained...
+```
 
 ### Basic Map Samples
 
