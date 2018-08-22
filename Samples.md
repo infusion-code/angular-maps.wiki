@@ -12,7 +12,7 @@ https://stackblitz.com/edit/angular4-nha6fc - We'll be looking to move all the s
 
 ### Polygons and Polylines
 - Map with complex polygon shape - [Bing](https://stackblitz.com/edit/bing-map-with-complex-polygon) | [Google](https://stackblitz.com/edit/google-map-with-complex-polygon)
-- Editable polygons - [Bing](https://next.plnkr.co/plunk/tYPIUQ) | [Google](https://next.plnkr.co/plunk/9EpFlp)
+- Editable polygons - [Bing](https://stackblitz.com/edit/bing-map-with-editable-polygon) | [Google](https://stackblitz.com/edit/google-map-with-editable-polygon)
 
 ### Custom Marker Samples
 
