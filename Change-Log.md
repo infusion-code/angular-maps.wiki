@@ -1,5 +1,10 @@
 # Release Change Log
 
+### 6.0.0
+ - support for Angular 6. 
+ - restructured to use angular package manager.
+ - moved samples from plunkr to stackblitz.
+
 ### 0.7.0
  - added editable polygon capability for google and bing. 
  - changed type of polygon emitters to IPolygonEvent.
