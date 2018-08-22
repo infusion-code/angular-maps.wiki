@@ -28,7 +28,7 @@ https://stackblitz.com/edit/angular4-nha6fc - We'll be looking to move all the s
 
 ### Advanced Samples
 
-- Layered map with multiple databound markers - [Bing](https://next.plnkr.co/plunk/XAokXU) | [Google](https://next.plnkr.co/plunk/mC8GRL)
+- Layered map with multiple databound markers - [Bing](https://stackblitz.com/edit/bing-map-with-databound-layers) | [Google](https://stackblitz.com/edit/google-map-with-databound-layers)
 - Map with multiple data-bound markers in a cluster layer with dynamic size markers - [Bing](https://next.plnkr.co/plunk/o4r20z) | [Google](https://next.plnkr.co/plunk/DBHpzO)
-- [Bing Map with spider cluster. Wicked. Special shoutout to @rbrundritt.](https://next.plnkr.co/plunk/GnHk3B)
+- [Bing Map with spider cluster. Wicked. Special shoutout to @rbrundritt.](https://stackblitz.com/edit/bing-map-with-spider-clusters)
 
