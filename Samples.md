@@ -1,9 +1,7 @@
 # Overview
 On this page, you will find various plunker samples illustrating the use of Angular Maps. Some samples contain both a Google and Bing implementation. Compare the code to see that the implementations are the same, the only difference being the injected map loader, which is exactly the objective of x-maps. 
 
-### Experimental - StackBlitz Sample
-
-https://stackblitz.com/edit/angular4-nha6fc - We'll be looking to move all the samples off Plunker to Stackblitz as we release the 6.0 version....
+**Note**: All samples have been moved from Plunker to Stackblitz as we had a lot of stability issues with Plunker. Try Stackblitz, it's a great platform for experimentation... The Plunker samples are still there, but are no longer maintained...
 
 ### Basic Map Samples
 
@@ -29,6 +27,6 @@ https://stackblitz.com/edit/angular4-nha6fc - We'll be looking to move all the s
 ### Advanced Samples
 
 - Layered map with multiple databound markers - [Bing](https://stackblitz.com/edit/bing-map-with-databound-layers) | [Google](https://stackblitz.com/edit/google-map-with-databound-layers)
-- Map with multiple data-bound markers in a cluster layer with dynamic size markers - [Bing](https://next.plnkr.co/plunk/o4r20z) | [Google](https://next.plnkr.co/plunk/DBHpzO)
+- Map with multiple data-bound markers in a cluster layer with dynamic size markers - [Bing](https://stackblitz.com/edit/bing-map-with-databound-cluster-layer) | [Google](https://stackblitz.com/edit/google-map-with-databound-cluster-layer)
 - [Bing Map with spider cluster. Wicked. Special shoutout to @rbrundritt.](https://stackblitz.com/edit/bing-map-with-spider-clusters)
 
