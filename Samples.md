@@ -16,11 +16,11 @@ https://stackblitz.com/edit/angular4-nha6fc - We'll be looking to move all the s
 
 ### Custom Marker Samples
 
-- [Bing Map with Canvas Marker (easily create any custom marker shapes)](https://next.plnkr.co/plunk/l8I40t)
-- [Bing Map with Rotated Image Marker](http://next.plnkr.co/plunk/2fPZld)
-- [Bing Map with Scaled Image Marker](https://next.plnkr.co/plunk/5aMrpF)
-- [Bing Map with Rounded Image Marker](https://next.plnkr.co/plunk/kLjeK2)
-- [Bing Map with Font Based Marker (use any icon font)](https://next.plnkr.co/plunk/hyaCYj)
+- [Bing Map with Canvas Marker (easily create any custom marker shapes)](https://stackblitz.com/edit/bing-map-with-canvas-marker)
+- [Bing Map with Rotated Image Marker](https://stackblitz.com/edit/bing-map-with-rotated-image-marker)
+- [Bing Map with Scaled Image Marker](https://stackblitz.com/edit/bing-map-with-scaled-image-marker)
+- [Bing Map with Rounded Image Marker](https://stackblitz.com/edit/bing-map-with-rounded-image-marker)
+- [Bing Map with Font Based Marker (use any icon font)](https://stackblitz.com/edit/bing-map-with-font-based-marker)
 
 ### Large Data
 - Map using MarkerLayer for large amounts of markers, 20,000 unclustered - [Bing](http://next.plnkr.co/plunk/bb8wu5) | [Google](http://next.plnkr.co/plunk/nL0DRx)
